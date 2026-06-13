@@ -1,0 +1,72 @@
+body{
+    background-color: rgb(255, 255, 255);
+    padding: 0%;
+    margin: 0%;
+
+}
+#MyH1{
+    text-align: center;
+    height: 100px;
+    font-size: 3rem;
+    margin-top: 50px;
+}
+#container{
+    display: flex;
+    flex-direction: column;
+    height: fit-content;
+    width: fit-content;
+    align-items: center;
+    border: 1px solid black;
+    justify-content: center;
+    padding: 100px;
+    margin-left: 400px;
+    gap: 20px;
+    background-color: beige;
+    color: black;
+    border-radius: 50px;
+    /* display: block; */
+}
+#container button{
+    font-size: 3rem;
+    padding: 10px 20px;
+
+}
+#controls{
+    display: flex;
+    gap: 20px;
+}
+#display{
+    font-size: 5rem;
+    color: blueviolet;
+    text-shadow: 3px 2px 2px hsla(0, 0%, 0%, 0.75);    
+    margin-bottom: 25px;
+}
+
+#Startbtn{
+    background-color: rgb(40, 171, 11);
+    color: white;
+}
+#Startbtn:hover{
+    background-color: rgb(30, 181, 0);
+
+}
+#Stopbtn{
+    background-color: rgb(207, 25, 25);
+    color: white;
+
+}
+#Stopbtn:hover{
+    background-color: rgb(249, 21, 21);
+    /* color: white; */
+
+}
+
+.reset{
+    background-color: rgb(28, 28, 150);
+    color: white;
+}
+.reset:hover{
+    background-color: rgb(0, 0, 199);
+    color: white;
+    
+}
